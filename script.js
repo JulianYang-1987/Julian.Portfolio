@@ -1,6 +1,40 @@
 // ============ Articles dataset (bilingual) ============
 // featured: shown in Selected Work. All appear in the Writing list.
 const ARTICLES = [
+
+   { date:"2026.12", url:"https://mp.weixin.qq.com/s/b951dR8g4NZHHabQPNWcJQ",
+    zh:{tag:"英文原版话剧 · 剧评", t:"英文原版话剧《肖申克的救赎》评论", d:"评首次来华的英文原版话剧，谈它如何回到斯蒂芬·金的原著，以及舞台如何重新讲述希望与救赎。"},
+    en:{tag:"Theatre · Review", t:"The Shawshank Redemption — a stage review", d:"On the English-language production's first tour of China — its return to Stephen King's novella, and how the stage retells a story of hope."},
+    pub:{zh:"剧焦", en:"Drama Focus"},
+    kind:"drama", featured:false },
+  { date:"2026.12", url:"https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651618443&idx=1&sn=dd25d3e2f2c965cf360eb46c7d43616a&chksm=58c3e4042fbd546f94ef5d474e7b657f2873ff2dc775e6c57df61d60e4f2eab0b41bf34f413f",
+    zh:{tag:"演员 · 侧写", t:"全度妍：定义一个时代的演员", d:"从《密阳》到《可能的爱》，回顾全度妍三十多年的演艺之路，以及她与李沧东的两次合作。"},
+    en:{tag:"Actor · Profile", t:"Jeon Do-yeon: An Actor Who Defined an Era", d:"From Secret Sunshine to Possible Love — a profile of Jeon Do-yeon's three-decade career and her two collaborations with Lee Chang-dong."},
+    kind:"people", featured:false },
+  { date:"2026.12", url:"https://mp.weixin.qq.com/s?__biz=MzIyNTg5NTAxNA==&mid=2247937942&idx=1&sn=454411b1311e5a6a178763317a3ec9fb&chksm=e95b388923669875441f7f3892ba2c5812a68d7f89a5dd29f0d4c2899168aafbb1d14953a0e9",
+    zh:{tag:"韩国电影 · 影评", t:"韩国电影《可能的爱》评论", d:"评李沧东新作，谈劳动、阶级与共情的限度，以及谁有资格讲述他人的苦难。"},
+    en:{tag:"Korean Film · Review", t:"Possible Love — a critical review", d:"On Lee Chang-dong's latest film — labour, class, the limits of empathy, and who has the right to tell another's suffering."},
+    pub:{zh:"外滩TheBund", en:"The Bund"},
+    kind:"film", featured:false },
+  { date:"2026.11", url:"https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651615757&idx=1&sn=e79f786a097bee1817228da5913c208d&chksm=583f167c75735a3e044d70d9f33aa07a27604e294862cb3e67198540df0ea497ef10c58e85f0",
+    zh:{tag:"英美电影 · 影评", t:"电影《茫然女王》评论", d:"评朱丽叶·比诺什主演的新片，谈失智症、性同意与老年照护的伦理困境。"},
+    en:{tag:"UK/US Film · Review", t:"Queen at Sea — a critical review", d:"On the drama starring Juliette Binoche — dementia, sexual consent and the ethical dilemmas of elder care."},
+    kind:"film", featured:false },
+  { date:"2026.11", url:"https://mp.weixin.qq.com/s/0huZqQRY2tjvERPD9DfYIQ",
+    zh:{tag:"德语电影 · 影评", t:"德语电影《罗斯》评论", d:"评桑德拉·惠勒主演的黑白影片，从一个17世纪女扮男装的故事，谈性别、身份与自我定义。"},
+    en:{tag:"German-language Film · Review", t:"Rose — a critical review", d:"On the black-and-white drama starring Sandra Hüller — gender, identity and self-definition in the story of a 17th-century woman living as a man."},
+    kind:"film", featured:false },
+  { date:"2026.10", url:"https://mp.weixin.qq.com/s/Xh96phx6MLhCFdH8O6A9rQ",
+    zh:{tag:"导演 · 专访", t:"专访许鞍华：为软弱的人拍电影，比拍英雄更好", d:"许鞍华在釜山国际电影节获颁山茶花奖之际，与她谈女性导演的处境、创作选择与电影人生。"},
+    en:{tag:"Director · Interview", t:"Ann Hui: Filming the Vulnerable, Not the Heroic", d:"An interview with Ann Hui as she received the Camellia Award at the Busan International Film Festival — on women directors, her choice of stories and a life in cinema."},
+    pub:{zh:"外滩TheBund", en:"The Bund"},
+    kind:"people", featured:false },
+  { date:"2026.09", url:"https://mp.weixin.qq.com/s?__biz=Mzk2ODA0MDQ4Ng==&mid=2247571464&idx=1&sn=40cdbf40dd3e078ae6bda9b585855b9b&chksm=c515e9dfae0a8da5e183914eb7f126da9db597e243df132b31fa9d5090dbb5ea58ac97106cbc",
+    zh:{tag:"戏剧 · 评论", t:"「韩女文学」与中国剧场", d:"从《素食者》《三十岁》到《我们成为的她》，谈韩国女性文学如何进入中国舞台，以及本土女性叙事的可能。"},
+    en:{tag:"Theatre · Essay", t:"Korean Women's Literature on the Chinese Stage", d:"From The Vegetarian to Kim Ji-young, Born 1982 — how three works by Korean women writers were adapted for Chinese theatre, and what they open up for local female narratives."},
+    pub:{zh:"剧焦", en:"Drama Focus"},
+    kind:"drama", featured:false },
+  
   { date:"2026.09",
   url: "https://mp.weixin.qq.com/s/f1-8paEYeuLH8WQVBT9b-g",
   zh: {tag: "剧集 · 剧评", t: "Netflix《百年孤独》剧评", d: "评这部网飞改编剧如何在宏大的影像叙事中，守住马尔克斯经典的文学灵魂与哥伦比亚本土性。"},
@@ -179,11 +213,11 @@ const MAGAZINE = [
 // ============ i18n dictionary ============
 const I18N = {
   zh: {
-    "brand.name":"杨祖占","brand.en":"Julian Yang",
+    "brand.name":"杨祖占","brand.en":"Jules Yang",
     "nav.about":"简介","nav.focus":"研究方向","nav.work":"代表作品","nav.writing":"文章","nav.print":"纸媒","nav.podcast":"播客","nav.collab":"合作",
     "hero.eyebrow":"影视 · 戏剧评论 / 播客制作 / 文化记者",
     "hero.title":"在银幕<br>与舞台之间，<br>看见更大的世界。",
-    "hero.lede":"我是杨祖占（Julian Yang），常驻上海的自由撰稿人与影视戏剧评论人。为《三联生活周刊》《看电影》撰写长文，主理播客「袭击电影院」，长期关注东亚电影、精品动画、热门剧集与流行文化。",
+    "hero.lede":"我是杨祖占（Jules Yang），常驻上海的自由撰稿人与影视戏剧评论人。为《三联生活周刊》《看电影》撰写长文，主理播客「袭击电影院」，长期关注东亚电影、精品动画、热门剧集与流行文化。",
     "hero.cta1":"看代表作品","hero.cta2":"谈合作",
     "hero.stat1.k":"发表长文","hero.stat1.v":"《三联生活周刊》36 篇",
     "hero.stat2.k":"写作语言","hero.stat2.v":"中文 · 英文",
@@ -221,14 +255,14 @@ const I18N = {
     "qr.xhs.n":"小红书 · 杨祖占","qr.xhs.d":"小红书扫码找到我",
     "qr.wx.n":"公众号 · 祖占电影手册","qr.wx.d":"微信扫码关注",
     "qr.xyz.n":"小宇宙 · 袭击电影院","qr.xyz.d":"扫码订阅播客",
-    "footer.copy":"© 2026 杨祖占 Julian Yang · 影视戏剧评论 / 媒体写作","footer.update":"本页持续更新 · Last updated 2026.07"
+    "footer.copy":"© 2026 杨祖占 Jules Yang · 影视戏剧评论 / 媒体写作","footer.update":"本页持续更新 · Last updated 2026.07"
   },
   en: {
-    "brand.name":"Julian Yang","brand.en":"杨祖占",
+    "brand.name":"Jules Yang","brand.en":"杨祖占",
     "nav.about":"About","nav.focus":"Focus","nav.work":"Selected Work","nav.writing":"Writing","nav.print":"Print","nav.podcast":"Podcast","nav.collab":"Collaborate",
     "hero.eyebrow":"Film & Theatre Critic / Podcast Producer / Culture Journalist",
     "hero.title":"Writing and listening,<br>between screen, stage and text.",
-    "hero.lede":"I'm Julian Yang (杨祖占), a Shanghai-based freelance writer and critic of film and theatre. I write long-form pieces for Sanlian Lifeweek, co-host the podcast Cinema Attack, and move between East Asia, Europe and Hollywood. This page tells you, in one click, who I am, what I write, and what we can build together.",
+    "hero.lede":"I'm Jules Yang (杨祖占), a Shanghai-based freelance writer and critic of film and theatre. I write long-form pieces for Sanlian Lifeweek, co-host the podcast Cinema Attack, and move between East Asia, Europe and Hollywood. This page tells you, in one click, who I am, what I write, and what we can build together.",
     "hero.cta1":"See selected work","hero.cta2":"Let's collaborate",
     "hero.stat1.k":"Long-form pieces","hero.stat1.v":"36 in Sanlian Lifeweek",
     "hero.stat2.k":"Working languages","hero.stat2.v":"Chinese · English",
@@ -263,10 +297,10 @@ const I18N = {
     "collab.4.t":"Translation / Cross-language","collab.4.d":"Interviews, writing and content adaptation across Chinese and English for international work.",
     "contact.title":"Want to build something together?","contact.lede":"Commissions, guest invitations and event collaborations are all welcome. I usually reply within one to two working days.",
     "contact.email":"Write to me · youngformovie@163.com","contact.note":"Based in Shanghai · open to remote & cross-timezone work",
-    "qr.xhs.n":"Xiaohongshu · Julian Yang","qr.xhs.d":"Scan to find me",
+    "qr.xhs.n":"Xiaohongshu · Jules Yang","qr.xhs.d":"Scan to find me",
     "qr.wx.n":"WeChat · Zuzhan's Cinema Notebook","qr.wx.d":"Scan to follow",
     "qr.xyz.n":"Xiaoyuzhou · Cinema Attack","qr.xyz.d":"Scan to subscribe",
-    "footer.copy":"© 2026 Julian Yang 杨祖占 · Film & Theatre Criticism / Media Writing","footer.update":"Continuously updated · Last updated 2026.07"
+    "footer.copy":"© 2026 Jules Yang 杨祖占 · Film & Theatre Criticism / Media Writing","footer.update":"Continuously updated · Last updated 2026.07"
   }
 };
 
