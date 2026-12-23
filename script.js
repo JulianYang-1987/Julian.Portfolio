@@ -264,7 +264,7 @@ const I18N = {
     "hero.title":"Writing and listening,<br>between screen, stage and text.",
     "hero.lede":"I'm Jules Yang (杨祖占), a Shanghai-based freelance writer and critic of film and theatre. I write long-form pieces for Sanlian Lifeweek, co-host the podcast Cinema Attack, and move between East Asia, Europe and Hollywood. This page tells you, in one click, who I am, what I write, and what we can build together.",
     "hero.cta1":"See selected work","hero.cta2":"Let's collaborate",
-    "hero.stat1.k":"Long-form pieces","hero.stat1.v":"36 in Sanlian Lifeweek",
+    "hero.stat1.k":"Long-form pieces","hero.stat1.v":"39 in Sanlian Lifeweek",
     "hero.stat2.k":"Working languages","hero.stat2.v":"Chinese · English",
     "hero.stat3.k":"Areas of focus","hero.stat3.v":"East Asia · Europe · Hollywood",
     "about.title":"About",
